@@ -6,7 +6,7 @@ CS 4379H Cryptography, Fall 2026
 
 **Paper:** LSB Steganography Using Pixel Locator Sequence with AES
 
-**AI assistant(s) used (name and version, e.g., "ChatGPT (GPT-5), Claude (Sonnet 5)"):** Gemini (Flash3.6), Claude (Opus 5.5)
+**AI assistant(s) used (name and version, e.g., "ChatGPT (GPT-5), Claude (Sonnet 5)"):** Gemini (Flash3.6), Claude (Opus 5.5), Copilot (GPT-6 Luna)
 
 ## How to use this log
 
@@ -39,7 +39,7 @@ _Role is one of: Reviewer, Archaeologist, Student Researcher, Reproducibility Ch
 
 | 3 | 11/15/2026 | Reproducibility Checker | The AI’s first version mapped pixels incorrectly for non-square images | CW | yes | Checked with a 4×3 image test; corrected the mapping and added a test | Widyane Kasbi
 
-| 4 | 11/21/2026 | Reproducibility Checker | The AI-assisted runner compares five images and checks text/PLS recovery | OK | yes | Four tests passed; all five images passed recovery; repeated outputs matched. The paper’s MSE/PSNR numbers still differ, and the cause is unresolved | Widyane Kasbi
+| 4 | 11/21/2026 | Reproducibility Checker | The AI-assisted runner compares five images and checks text/PLS recovery | OK | partially | Four tests passed; all five images passed recovery; repeated outputs matched. The paper’s MSE/PSNR numbers still differ, and the cause is unresolved | Widyane Kasbi
 
 | 5 | 11/22/2026 | Student Researcher | Compares repository AES-256 CTR with ChaCha20 and sequential with seeded-random PLS | OK | yes | Six tests passed; both ciphers recovered the message with equal output length; both PLS orders recovered the payload in all five images; tables saved in extension-results | Widyane Kasbi |
 
@@ -52,11 +52,12 @@ _Role is one of: Reviewer, Archaeologist, Student Researcher, Reproducibility Ch
 
 ## End-of-semester summary (fill in before the final demo)
 
-- Total AI outputs logged: \_**\_** Verified correct: \_**\_** Failed verification: \_**\_**
+- Total AI outputs logged: 8 \_**\_** Verified correct: 7 \_**\_** Failed verification:1 \_**\_**
 - The two most consequential AI failures (present these in Task 6, lessons learned):
 
-Failure 1:
+Failure 1: AI mapped pixels incorrectly for non-square images. A 4×3 test exposed the bug, and the team corrected the mapping and added a test.
 
-Failure 2:
+Failure 2: N/A
 
 - Which verification habit saved your team the most time?
+Testing with small, controlled examples before running the full project.

@@ -49,6 +49,10 @@ _Role is one of: Reviewer, Archaeologist, Student Researcher, Reproducibility Ch
 
 | 8 | 11/27/2026 | Student Researcher | AI-assisted PLS v2: pixel order made from the password, length header, AES-GCM raw bytes instead of hex | OK | yes | Seven unit tests passed; comparison run showed the PLS file going from 8,296 bytes to 0 and a wrong password being rejected instead of crashing | Sid Singh |
 
+| 9 | 11/27/2026 | Student Researcher | AI-assisted compression extension: compress plaintext before AES encryption and LSB embedding | OK | yes | Tested on five images; ciphertext reduced by 93.6%; PSNR improved by ~12 dB; MSE decreased significantly; message recovery succeeded in all cases | Allen Hernandez |
+
+| 10 | 11/28/2026 | Student Researcher | AI-assisted analysis of compression effects on steganographic image quality and storage efficiency | OK | yes | Verified that smaller encrypted payloads required fewer pixel modifications during embedding; results showed improved PSNR, reduced MSE, and successful message recovery across all five test images | Allen H |
+
 
 ## End-of-semester summary (fill in before the final demo)
 

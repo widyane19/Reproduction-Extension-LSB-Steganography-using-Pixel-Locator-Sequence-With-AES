@@ -20,6 +20,7 @@
 - `pls_v2.py` hides and reveals a message without a PLS file.
 - `test_pls_v2.py` checks the round trip, wrong password, changed image, size limit, and pixel order.
 - `compare_pls_v2.py` compares the original method with PLS v2 and saves tables in `pls-v2-results/`.
+- `compression_extension.py` 
 - `reproduction-results/` and `extension-results/` contain generated images and result tables from runs.
 - `Group-AI-AUDIT.md` records AI assistance used for the project.
 
